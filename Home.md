@@ -9,7 +9,7 @@ To build this binary, you need to compile for a bare metal target such as `thumb
 Alternatively you can compile it for the host system by passing additional linker arguments:
 
 `# Linux
-cargo rustc -- -C link-arg=-nostartfiles
+cargo rustc -- -C link-arg=-nostartfiles 
 #Windows
 cargo rustc -- -C link-args="/Entry:_start /SUBSYSTEM:console
 #macOS
