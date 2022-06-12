@@ -10,8 +10,10 @@ Alternatively you can compile it for the host system by passing additional linke
 
 `# Linux
 cargo rustc -- -C link-arg=-nostartfiles`
+
 `#Windows
 cargo rustc -- -C link-args="/Entry:_start /SUBSYSTEM:console`
+
 `#macOS
 cargo rustc -- -C link-args="-e __start -static -nostartfiles"`
 
